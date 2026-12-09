@@ -75,17 +75,8 @@ Attaching an internet gateway to a VPC means resources can now access the intern
 ![Internet gateways](https://nextwork.ai/fikayomi-folarin/uploads/7f907ac7-2473-5c15-a8be-edb36581cdba_4ae90410)
 
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://nextwork.ai/static/nextwork-logo-paper.svg" /><img src="https://nextwork.ai/static/nextwork-logo-leather.svg" alt="NextWork" width="300" /></picture>
 
-# Creating a Private Subnet
-
-**Project Link:** [View Project](https://nextwork.ai/projects/4e96e29d-98b8-551e-ae93-da39c36e30fd)
-
-**Author:** Fikayomi Folarin
-
----
-
-Continuing from the previous Project;
+## Continuing from the previous Project;
 
 
 Continuing from My previous networking (VPC) project, In this project, I will demonstrate adding Private subnets  to my vpc and create route tables for it and also add security to the subnet I'm doing this project to learn more on AWS Networking (VPC)
