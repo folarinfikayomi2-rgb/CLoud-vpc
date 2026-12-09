@@ -73,3 +73,85 @@ Internet gateways are the connectors of the internet and the subnet. The interne
 Attaching an internet gateway to a VPC means resources can now access the internet and the services can now become available to users. If I missed this step, if i had a internet facing website without an internet gateway, users will not be able to access my website
 
 ![Internet gateways](https://nextwork.ai/fikayomi-folarin/uploads/7f907ac7-2473-5c15-a8be-edb36581cdba_4ae90410)
+
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://nextwork.ai/static/nextwork-logo-paper.svg" /><img src="https://nextwork.ai/static/nextwork-logo-leather.svg" alt="NextWork" width="300" /></picture>
+
+# Creating a Private Subnet
+
+**Project Link:** [View Project](https://nextwork.ai/projects/4e96e29d-98b8-551e-ae93-da39c36e30fd)
+
+**Author:** Fikayomi Folarin
+
+---
+
+Continuing from the previous Project;
+
+
+Continuing from My previous networking (VPC) project, In this project, I will demonstrate adding Private subnets  to my vpc and create route tables for it and also add security to the subnet I'm doing this project to learn more on AWS Networking (VPC)
+
+### ✍️ What are we doing in this step?
+
+In this step, I will create a Private subnet and add securitymeasures to it.
+
+### ✍️ What are we doing in this step?
+
+In this step, I will created a private subnet because i'll be hosting my private resouces into it which should not be publicly accessible
+
+### What is Amazon VPC?
+
+Amazon VPC is an isolatd section of the network where you can launch resources. It is useful because it gives you the ability to have your own logically isolated network and gives you full control over your network settings and security
+
+### How I used Amazon VPC in this project
+
+In today's project, I used Amazon VPC to create a private subnet, associate a route table, and created a NACL for the private subnet which blocks all potential access into the vpc
+
+### One thing I didn't expect in this project was...
+
+One thing I didn't expect in this project is how The knowledge of the previous task still gave me the clear understanding of how to go about all the tasks in this project
+
+### This project took me...
+
+This project took me 30minutes
+
+## Private vs Public Subnets
+
+The difference between public and private subnets is that:
+
+\* A  public subnet is publicly accessible over the internet through an internet gateway. Public subnets are used launch resources which are not meant to be made public over the internet.
+
+\* A private subnet is used to launch resources which are meant to stay confidential and not publicly accessible over the internet
+
+Having private subnets are useful because It enhances confidentiality of services and resouces from being accessed by adversaries
+
+My private and public subnets cannot have the same CIDR block to avoid overlapping of the subnets so i creaeda different IP range for each subnet
+
+### ✍️ What are we doing in this step?
+
+In this step, I will Create a route table for my private subnet because it directs my private resources where to send traffic
+
+![Private vs Public Subnets](https://nextwork.ai/fikayomi-folarin/uploads/4e96e29d-98b8-551e-ae93-da39c36e30fd_afe1fdbd)
+
+## A dedicated route table
+
+By default, my private subnet is associated with The VPC aws generated when i created the vpc
+
+I had to set up a new route table because the default route table has an internet gateway which will make my private subnet public
+
+My private subnet's dedicated route table only has one inbound and one outbound rule that allows only traffic within my VPC
+
+### ✍️ What are we doing in this step?
+
+In this step, I will create a private Network ACLs because i do not want any unauthorized inbound and outbound traffic into my private subnet
+
+![A dedicated route table](https://nextwork.ai/fikayomi-folarin/uploads/4e96e29d-98b8-551e-ae93-da39c36e30fd_b4b904b5)
+
+## A new network ACL
+
+By default, my private subnet is associated with with The default NACL that was created when i created the new VPC
+
+I set up a dedicated network ACL for my private subnet because i do not want any unauthorized access into my private subnet. It should only send traffic within subnets in the VPC
+
+My new network ACL has two simple rules an inbound rule That denies all inbound traffic and an outbound rule that denies all outbound traffic
+
+![A new network ACL](https://nextwork.ai/fikayomi-folarin/uploads/4e96e29d-98b8-551e-ae93-da39c36e30fd_1ed2cb07)
