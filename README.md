@@ -18,7 +18,7 @@ Hello Everyone, My name Is Fikayomi Folarin and In this project, I will demonstr
 
 ### What I did in this step
 
-In this step, I will navigate to the aws manageent conole and search for vpc so it will bring the interface of the vpc. With this ,In This task i'll gain practical knowledge on creating my first vpc in the aws cloud
+In this step, I will navigate to the aws management console and search for vpc so it will bring the interface of the vpc. With this task, i'll gain practical knowledge on creating my first vpc in the aws cloud
 
 ### How VPCs work
 
